@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Reefer Monitoring</string>
+    <string name="home_title">Reefer Data</string>
+    <string name="graph_title">Temperature and Humidity</string>
+    <string name="map_title">Shipment Location</string>
+    <string name="shipment_temp">Shipment Temp: %d°C</string>
+    <string name="shipment_humidity">Shipment Humidity: %d%%</string>
+    <string name="reefer_temp">Reefer Temp: %d°C</string>
+    <string name="reefer_humidity">Reefer Humidity: %d%%</string>
+    <string name="timestamp">Time: %s</string>
+    <string name="no_data">No data available</string>
+    <string name="grant_permissions">Please grant SMS and Location permissions</string>
+</resources>
